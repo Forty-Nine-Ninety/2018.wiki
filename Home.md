@@ -10,3 +10,5 @@ For information on the drive console, see the CONSOLE page
 
 [2018 FRC Control Systems Info (Screensteps Live)](http://wpilib.screenstepslive.com/s/currentCS)
 
+[WPI Outline for 2019](http://wp.wpi.edu/wpilib/files/2018/05/Building-and-Contributing-to-WPILib-2018.pdf)
+
